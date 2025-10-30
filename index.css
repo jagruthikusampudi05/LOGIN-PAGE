@@ -1,0 +1,101 @@
+html, body{
+    margin: 0;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10pt;
+    background: linear-gradient(135deg, #eded1d, #059707);
+    color: whitesmoke;
+    
+}
+
+
+:focus{
+    outline: none;
+
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(135deg, #eded1d, #059707);
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+section .leftPanel{
+    width: 400px;
+    
+}
+section .RightPanel{
+    background: whitesmoke;
+    color: black;
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: column;
+    
+}
+
+section .leftPanel h1{
+    font-size: 50pt;
+}
+
+section .leftPanel p{
+    font-size: 20pt;
+}
+
+
+section .RightPanel .caption{
+    margin-top: 10px;
+}
+
+section .RightPanel input{
+    height: 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+section .RightPanel .fpassword{
+    margin-top: 5px;
+    text-align: right;
+}
+
+section .RightPanel .fpassword span{
+    color:#059707;
+    cursor: pointer;
+}
+
+
+section .RightPanel .fpassword span:hover{
+    color:rgb(150, 11, 11);
+}
+
+section .RightPanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background:rgb(61, 17, 220) ;
+    cursor: pointer;
+    color: whitesmoke;
+}
+
+section .RightPanel button:hover{
+    background:rgb(150, 11, 11);
+}
+
+section .RightPanel .signup{
+    margin-top: 30px;
+}
+
+section .RightPanel .signup span{
+    color:#059707 ;
+    cursor: pointer;
+}
+
+section .RightPanel .signup span:hover{
+    color: rgb(150, 11, 11);
+}
+
